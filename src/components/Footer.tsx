@@ -4,7 +4,7 @@ import { site } from '../data'
 
 export const Footer = () => <footer className="bg-navy text-sm text-white">
   <div className="wrap grid gap-8 py-8 md:grid-cols-[1fr_.7fr_1.3fr_1.3fr_1fr] md:divide-x md:divide-white/30 [&>div]:md:pl-6">
-    <div className="text-center"><img src="/logo.webp" alt="" className="mx-auto w-28"/><b className="text-2xl">HASINI’S</b><p className="tracking-[.4em]">ACADEMY</p></div>
+    <div><img src="/logo-full.webp" alt="Hasini’s Academy" className="mx-auto w-40"/></div>
     <div className="flex flex-col gap-2"><b>Menu</b>{[['/about','About'],['/courses','Courses'],['/contact','Contact'],['/admission','Admission']].map(([to,l]) => <Link key={to} to={to}>{l}</Link>)}</div>
     <div className="space-y-3"><b>Contacts</b><a href={`mailto:${site.email}`} className="flex gap-2 break-all"><Mail size={18} className="shrink-0"/>{site.email}</a><a href="tel:+918870633653" className="flex gap-2"><Phone size={18}/>{site.phone}</a>
       <div className="flex gap-4">{[Facebook,Instagram,Youtube].map((I,i) => <span key={i} className="rounded-full bg-white p-2 text-navy"><I size={18}/></span>)}</div></div>
