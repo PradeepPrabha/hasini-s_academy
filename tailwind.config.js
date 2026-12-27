@@ -1,0 +1,1 @@
+export default { content: ['./index.html','./src/**/*.tsx'], theme: { extend: { colors: { navy: '#06246b', royal: '#0b5ed7', sky: '#6cc4ff', sun: '#ffc93c' }, fontFamily: { sans: ['Poppins','sans-serif'], hand: ['Caveat','cursive'] } } } }

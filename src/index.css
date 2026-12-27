@@ -1,0 +1,18 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer components {
+ .wrap { @apply mx-auto max-w-6xl px-5; }
+ .card { @apply rounded-xl border border-blue-100 bg-white p-5 shadow-sm; }
+ .btn { @apply inline-flex items-center justify-center gap-2 rounded-full bg-navy px-6 py-2.5 text-sm font-semibold text-white hover:bg-royal; }
+ .field { @apply w-full rounded-md border border-blue-200 px-3 py-2.5 text-sm focus:outline-royal; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise .7s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tw { opacity: 0; }
+  .tw-on .tw { animation: show 0s forwards, caret 40ms; animation-delay: inherit; }
+  .tw-on .tw { animation-fill-mode: forwards, none; }
+  @keyframes show { to { opacity: 1; } }
+  @keyframes caret { from, to { box-shadow: .08em 0 0 currentColor; } }
+}
