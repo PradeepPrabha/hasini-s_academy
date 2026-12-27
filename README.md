@@ -13,4 +13,3 @@ Text lives in src/data.ts and src/pages.tsx. Forms open the visitor’s email ap
 - src/data.ts: text and contacts
 - src/main.tsx: routes
 - public: images
-"# hasini-s_academy" 
